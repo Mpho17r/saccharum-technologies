@@ -56,8 +56,8 @@ footer{background:#041711;color:rgba(255,255,255,.6);padding:48px 0 24px}.foot-t
 .wmk{position:absolute;left:1.6cqw;bottom:1cqw;font-size:.9cqw;letter-spacing:.24em;font-weight:700;opacity:.8}
 .points{display:grid;gap:18px}.point{display:flex;gap:14px;align-items:flex-start}.point .ic{width:34px;height:34px;border-radius:9px;background:rgba(210,170,97,.14);border:1px solid rgba(210,170,97,.4);display:grid;place-items:center;font:700 14px var(--serif);color:var(--gold);flex:none}.point strong{display:block;font:600 16px var(--serif);margin-bottom:4px}.point p{margin:0;font-size:13px;line-height:1.65;color:rgba(255,255,255,.66)}
 .linda-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
-.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);margin-top:72px}.feat{background:#0a2a22;padding:26px 24px}.feat span{font-size:10px;letter-spacing:.16em;font-weight:700;color:var(--gold)}.feat h3{font:600 18px var(--serif);margin:12px 0 8px}.feat p{margin:0;font-size:13px;line-height:1.7;color:rgba(255,255,255,.62)}
-.watch{margin-top:72px;display:grid;grid-template-columns:1.5fr .5fr;gap:40px;align-items:center}.watch h3{font:600 clamp(24px,3vw,32px)/1.15 var(--serif);letter-spacing:-.04em;margin:0 0 10px}.watch .sub{font-size:14px;line-height:1.7;color:rgba(255,255,255,.66);margin:0 0 20px;max-width:560px}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);margin-top:56px}.feat{background:#0a2a22;padding:26px 24px}.feat span{font-size:10px;letter-spacing:.16em;font-weight:700;color:var(--gold)}.feat h3{font:600 18px var(--serif);margin:12px 0 8px}.feat p{margin:0;font-size:13px;line-height:1.7;color:rgba(255,255,255,.62)}
+.watch{margin-top:72px;display:grid;grid-template-columns:1.5fr .5fr;gap:40px;align-items:start}.watch h3{font:600 clamp(24px,3vw,32px)/1.15 var(--serif);letter-spacing:-.04em;margin:0 0 10px}.watch .sub{font-size:14px;line-height:1.7;color:rgba(255,255,255,.66);margin:0 0 20px;max-width:560px}
 .vtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.vtabs button{font:700 12px var(--body);color:rgba(255,255,255,.75);background:none;border:1px solid rgba(255,255,255,.22);padding:9px 14px;border-radius:99px;cursor:pointer}.vtabs button[aria-pressed=true]{background:#fff;color:var(--deep);border-color:#fff}
 video{width:100%;display:block;border-radius:12px;background:#000;box-shadow:0 20px 60px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.12)}
 .phone{width:min(100%,260px);margin:auto;background:#05100d;padding:8px;border-radius:34px;border:1px solid #2c3b35;box-shadow:0 25px 60px rgba(0,0,0,.5)}.phone video{border-radius:27px;aspect-ratio:9/16;object-fit:cover;box-shadow:none;border:0}
@@ -65,6 +65,11 @@ video{width:100%;display:block;border-radius:12px;background:#000;box-shadow:0 2
 @media(max-width:900px){.linda-stage{grid-template-columns:1fr;gap:34px}.feat-grid{grid-template-columns:1fr 1fr}.watch{grid-template-columns:1fr}.phone{margin:0}}
 @media(max-width:720px){.panel{zoom:1.15}.feat-grid{grid-template-columns:1fr;margin-top:48px}.watch{margin-top:48px}.audience{display:flex}.audience button{flex:1;padding:11px 8px}.scr{font-size:2.6cqw}}
 .platform:not(.featured){grid-column:1/-1}.platform.featured{grid-column:1/-1;background:linear-gradient(135deg,#0a2a22,#0d4635);color:#fff;border-color:rgba(210,170,97,.35)}.platform.featured h3{color:#fff}.platform.featured p{color:rgba(255,255,255,.72);max-width:640px}.platform.featured .chips span{color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.22)}.platform.featured .text-link{color:var(--gold)}.platform.featured .platform-icon{background:#05100d}.platform.featured .status{background:rgba(207,234,185,.18);color:#cfeab9}.platform.featured .btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+
+.controls{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:6px 0 26px}.controls .audience{margin:0}.audience.theme button{padding:11px 18px}
+.shot{margin:0}.browser{border-radius:12px;overflow:hidden;background:#0c1512;border:1px solid rgba(255,255,255,.16);box-shadow:0 28px 70px rgba(0,0,0,.5)}.bbar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#101d19;border-bottom:1px solid rgba(255,255,255,.1)}.bbar i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.22)}.bbar span{margin-left:12px;font-size:11px;color:rgba(255,255,255,.5);letter-spacing:.04em}.browser img{display:block;width:100%;height:auto;transition:opacity .25s}.shot figcaption{font-size:11px;color:rgba(255,255,255,.45);margin-top:12px}
+.vtabs.small{justify-content:center}.vtabs.small button{padding:7px 12px}
+@media(max-width:720px){.controls{flex-direction:column;align-items:stretch}.controls .audience{display:flex}}
 </style>
 </head>
 <body>
@@ -96,63 +101,47 @@ video{width:100%;display:block;border-radius:12px;background:#000;box-shadow:0 2
 <section class="platforms" id="platforms"><div class="wrap">
 <div class="section-head"><div class="eyebrow">Our platforms</div><h2>Products built to solve real problems.</h2><p>We are developing a growing portfolio of software platforms. Each product has a clear purpose, with room to grow alongside the organisations that use it.</p></div>
 <div class="platform-grid">
-<article class="platform featured"><div class="platform-top"><div class="platform-icon">L</div><span class="status">Live platform</span></div><h3>LINDA</h3><p>Linked Intelligence for Networked Development &amp; Administration. A business management platform that began with funeral service providers and now also serves other businesses — bringing people, administration and day-to-day operations into one calm, connected workspace.</p><div class="chips"><span>Funeral services</span><span>Business management</span><span>Operations</span><span>Team &amp; customers</span><span>Invoicing</span></div><div class="btns"><a class="btn btn-gold" href="#linda">See LINDA in action <span aria-hidden="true">↓</span></a><a class="text-link" href="https://linda.saccharumtech.co.za" target="_blank" rel="noopener noreferrer">Visit LINDA <span aria-hidden="true">↗</span></a></div></article>
+<article class="platform featured"><div class="platform-top"><div class="platform-icon">L</div><span class="status">Live platform</span></div><h3>LINDA</h3><p>Linked Intelligence for Networked Development &amp; Administration. A funeral management platform for funeral homes and service providers, covering cases, families, mortuary, memberships and finance. The same platform also runs general businesses, with customers, appointments, invoices and tasks, all in one calm, connected workspace.</p><div class="chips"><span>Funeral management</span><span>Business management</span><span>Cases &amp; families</span><span>Memberships</span><span>Invoicing</span></div><div class="btns"><a class="btn btn-gold" href="#linda">See LINDA in action <span aria-hidden="true">↓</span></a><a class="text-link" href="https://linda.saccharumtech.co.za" target="_blank" rel="noopener noreferrer">Visit LINDA <span aria-hidden="true">↗</span></a></div></article>
 <article class="platform"><div class="platform-top"><div class="platform-icon">F</div><span class="status build">In development</span></div><h3>Saccharum Fleet</h3><p>An enterprise and public-sector fleet management platform concept focused on visibility, accountability and coordinated fleet operations across departments, facilities, branches and regions.</p><div class="chips"><span>Fleet operations</span><span>Accountability</span><span>Enterprise &amp; public sector</span></div><a class="text-link" href="#contact">Discuss a fleet challenge <span aria-hidden="true">→</span></a></article>
 </div></div></section>
 
 <section class="linda" id="linda"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Featured platform · Live</div><h2>LINDA. One calm workspace for your whole business.</h2><p>Built first for funeral homes, where every detail matters, and now open to any business that runs on people, appointments and trust. See how it works for your kind of organisation.</p>
-<div class="linda-badges"><span>FUNERAL HOMES</span><span>GENERAL BUSINESSES</span><span>YOUR OWN BRANDING</span></div></div>
+<div class="section-head"><div class="eyebrow">Featured platform · Live</div><h2>LINDA. Funeral management, made calm.</h2><p>LINDA is a funeral management platform: cases, families, run sheets, mortuary, memberships, transport and finance in one place. The same platform also runs general businesses, with customers, appointments, invoices and tasks.</p>
+<div class="linda-badges"><span>FUNERAL MANAGEMENT</span><span>BUSINESS MANAGEMENT</span><span>TWO LOOKS: CLASSIC &amp; GLASS</span></div></div>
 
-<div class="audience" role="tablist" aria-label="Choose your kind of business"><button role="tab" id="tab-funeral" aria-selected="true" aria-controls="view-funeral" data-view="funeral">Funeral homes</button><button role="tab" id="tab-business" aria-selected="false" aria-controls="view-business" data-view="business" tabindex="-1">Other businesses</button></div>
+<div class="controls"><div class="audience" role="tablist" aria-label="Choose your kind of business"><button role="tab" id="tab-funeral" aria-selected="true" data-view="funeral">Funeral homes</button><button role="tab" id="tab-business" aria-selected="false" data-view="business" tabindex="-1">Other businesses</button></div>
+<div class="audience theme" role="group" aria-label="Choose the look"><button type="button" aria-pressed="true" data-look="classic">Classic</button><button type="button" aria-pressed="false" data-look="glass">Glass</button></div></div>
 
 <div class="linda-stage">
- <div class="lap" role="img" aria-label="Illustration of the LINDA dashboard using sample data"><div class="bez"><div class="scr">
-  <div class="panel on" id="view-funeral" role="tabpanel" aria-labelledby="tab-funeral">
-   <div class="tb"><b>LINDA</b><span class="t">Home</span><span class="t on">Cases</span><span class="t">Mortuary</span><span class="t">Calendar</span><span class="t">Finance</span><span class="av">MS</span></div>
-   <div class="g3">
-    <div class="card"><div class="lb">Active cases</div><div class="row">Thabo Mokoena · Service Sat<span class="pl">Preparing</span></div><div class="row">Nomsa Dube · Burial Fri<span class="pl a">Confirmed</span></div><div class="row">Sipho Khumalo · First call<span class="pl a">New</span></div></div>
-    <div class="card"><div class="lb">Run sheet · Saturday</div><div class="row"><b>06:30</b>Mortuary preparation</div><div class="row"><b>08:15</b>Family collected</div><div class="row"><b>10:00</b>Service</div><div class="row"><b>12:30</b>Burial</div></div>
-    <div class="card"><div class="lb">Mortuary</div>Preparation<div class="bar"><i style="width:100%"></i></div>Dressing<div class="bar"><i style="width:70%"></i></div>Ready for family<div class="bar"><i style="width:40%"></i></div></div>
-   </div><div class="wmk">MOKOENA &amp; SONS</div><div class="sample">SAMPLE DATA</div></div>
-  <div class="panel" id="view-business" role="tabpanel" aria-labelledby="tab-business" hidden>
-   <div class="tb"><b>LINDA</b><span class="t">Home</span><span class="t">Customers</span><span class="t on">Appointments</span><span class="t">Invoices</span><span class="t">Tasks</span><span class="av">MS</span></div>
-   <div class="g3">
-    <div class="card"><div class="lb">Appointments</div><div class="row"><b>09:00</b>Consultation · Lerato</div><div class="row"><b>11:30</b>Site visit · Kagiso</div><div class="row"><b>14:00</b>Follow-up · Naledi</div></div>
-    <div class="card"><div class="lb">Money in</div><svg class="spark" viewBox="0 0 400 150" aria-hidden="true"><path d="M0 125 C40 105 70 115 110 85 S170 95 210 58 S290 78 330 38 S380 28 400 18" fill="none" stroke="#f5d58f" stroke-width="5" stroke-linecap="round"/></svg><div class="big">At a glance</div></div>
-    <div class="card"><div class="lb">Team</div><div class="row"><span class="dot"></span>Thandi<span class="pl">Online</span></div><div class="row"><span class="dot a"></span>Sipho<span class="pl a">Busy</span></div><div class="row"><span class="dot w"></span>Anele<span class="pl" style="background:rgba(255,255,255,.35);color:#fff">Away</span></div></div>
-   </div><div class="wmk">YOUR BRAND HERE</div><div class="sample">SAMPLE DATA</div></div>
- </div></div><div class="base"></div></div>
-
+ <figure class="shot"><div class="browser"><div class="bbar"><i></i><i></i><i></i><span>linda.saccharumtech.co.za</span></div>
+  <img id="shot" src="assets/linda/shot-funeral-classic.webp" width="1440" height="900" alt="LINDA funeral management dashboard in the classic look, showing coming-up funerals, active cases and recent cases" decoding="async"></div>
+  <figcaption>Sample data. Names and figures are fictional.</figcaption></figure>
  <div class="points" id="points-funeral">
   <div class="point"><span class="ic">1</span><div><strong>Every case, first call to burial</strong><p>Cases, families, run sheets and the mortuary in one place, so nothing is missed on the day.</p></div></div>
-  <div class="point"><span class="ic">2</span><div><strong>Families kept informed</strong><p>Share service details with the family and keep the whole team on the same page.</p></div></div>
-  <div class="point"><span class="ic">3</span><div><strong>Memberships &amp; transport</strong><p>Manage memberships and coordinate transport alongside everything else.</p></div></div>
+  <div class="point"><span class="ic">2</span><div><strong>Memberships &amp; money</strong><p>Plans, covered dependents, contributions, payments and case balances.</p></div></div>
+  <div class="point"><span class="ic">3</span><div><strong>Team &amp; transport</strong><p>See who is on shift, coordinate drivers and keep families informed.</p></div></div>
  </div>
  <div class="points" id="points-business" hidden>
-  <div class="point"><span class="ic">1</span><div><strong>Customers &amp; appointments</strong><p>Keep every customer and booking in one place instead of across notebooks and chats.</p></div></div>
+  <div class="point"><span class="ic">1</span><div><strong>Customers &amp; appointments</strong><p>Every customer and booking in one place instead of notebooks and chats.</p></div></div>
   <div class="point"><span class="ic">2</span><div><strong>Invoices &amp; tasks</strong><p>Send invoices, follow up payments and let the team tick off the work.</p></div></div>
-  <div class="point"><span class="ic">3</span><div><strong>Know who is available</strong><p>See at a glance who is online, busy or away.</p></div></div>
+  <div class="point"><span class="ic">3</span><div><strong>Know who is available</strong><p>See at a glance who is online, busy or away. Memberships stay hidden: they are for funeral homes only.</p></div></div>
  </div>
 </div>
 
 <div class="linda-actions"><a class="btn btn-gold" href="https://linda.saccharumtech.co.za" target="_blank" rel="noopener noreferrer">Open LINDA <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="mailto:Saccharumtech@outlook.com?subject=LINDA%20walkthrough%20request&amp;body=Hi%20Saccharum%2C%0A%0AI%27d%20like%20a%20walkthrough%20of%20LINDA.%0A%0ABusiness%20name%3A%0AType%20of%20business%3A%0A">Request a walkthrough</a></div>
 
 <div class="feat-grid">
- <div class="feat"><span>GLASS THEME</span><h3>A workspace people enjoy opening</h3><p>Choose the calm Glass look or the classic theme. Each person picks their own.</p></div>
- <div class="feat"><span>YOUR BRANDING</span><h3>Make it yours</h3><p>Add your logo and watermark so LINDA carries your business name.</p></div>
+ <div class="feat"><span>TWO LOOKS &amp; YOUR BRANDING</span><h3>Classic or Glass, with your logo</h3><p>Each person picks the look they prefer, and your logo and watermark carry your business name.</p></div>
  <div class="feat"><span>KAI ASSISTANT</span><h3>Help with the busy work</h3><p>Ask the built-in assistant for help instead of digging through screens.</p></div>
  <div class="feat"><span>TEAM PRESENCE</span><h3>See who is available</h3><p>Online, busy or away, so the right person gets the right job.</p></div>
- <div class="feat"><span>ONE PLATFORM</span><h3>Funeral or general business</h3><p>LINDA adapts to the kind of business you run, and only shows what is relevant.</p></div>
- <div class="feat"><span>BUILT IN SOUTH AFRICA</span><h3>By Saccharum Technologies</h3><p>Designed around real operational needs, and improved with the people who use it.</p></div>
 </div>
 
 <div class="watch">
- <div><h3>Watch LINDA in action</h3><p class="sub">Short walkthroughs of how LINDA helps funeral homes and other businesses. Sample data is used throughout.</p>
- <div class="vtabs" role="group" aria-label="Choose a video"><button type="button" aria-pressed="true" data-src="overview">Overview</button><button type="button" aria-pressed="false" data-src="business">For businesses (voiceover)</button></div>
- <video id="mainvideo" controls preload="none" playsinline poster="assets/linda/poster-overview.jpg"><source src="assets/linda/linda-overview.mp4" type="video/mp4">Your browser does not support video.</video>
- <div class="linda-note">Illustrative sample data. Names and figures are fictional.</div></div>
- <div class="phone"><video controls preload="none" playsinline poster="assets/linda/poster-ad.jpg" aria-label="LINDA advert, vertical"><source src="assets/linda/linda-ad-vertical.mp4" type="video/mp4"></video></div>
+ <div><h3>Watch LINDA in action</h3><p class="sub">Short walkthroughs for funeral homes and other businesses. Sample data is used throughout.</p>
+ <div class="vtabs" role="group" aria-label="Choose a widescreen video"><button type="button" aria-pressed="true" data-src="overview">Overview</button><button type="button" aria-pressed="false" data-src="business">For businesses (voiceover)</button></div>
+ <video id="mainvideo" controls preload="none" playsinline poster="assets/linda/poster-overview.jpg"><source src="assets/linda/linda-overview.mp4" type="video/mp4">Your browser does not support video.</video></div>
+ <div><div class="vtabs small" role="group" aria-label="Choose a vertical video"><button type="button" aria-pressed="true" data-v="ad">Advert</button><button type="button" aria-pressed="false" data-v="funeral">Funeral</button><button type="button" aria-pressed="false" data-v="business">Business</button></div>
+ <div class="phone"><video id="phonevideo" controls preload="none" playsinline poster="assets/linda/poster-ad.jpg" aria-label="LINDA vertical video"><source src="assets/linda/linda-ad-vertical.mp4" type="video/mp4"></video></div></div>
 </div>
 </div></section>
 <section id="solutions"><div class="wrap">
@@ -193,11 +182,17 @@ menu.addEventListener('click',()=>{const open=links.classList.toggle('open');men
 links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Menu'}));
 document.getElementById('year').textContent=new Date().getFullYear();
 (function(){
- const tabs=[...document.querySelectorAll('.audience [role=tab]')];
- function show(v){tabs.forEach(t=>{const on=t.dataset.view===v;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;const p=document.getElementById('view-'+t.dataset.view);p.hidden=!on;p.classList.toggle('on',on);document.getElementById('points-'+t.dataset.view).hidden=!on})}
- tabs.forEach((t,i)=>{t.addEventListener('click',()=>show(t.dataset.view));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];show(n.dataset.view);n.focus()}})});
- const mv=document.getElementById('mainvideo'),vb=[...document.querySelectorAll('.vtabs button')];
+ const tabs=[...document.querySelectorAll('.audience [role=tab]')],looks=[...document.querySelectorAll('[data-look]')],img=document.getElementById('shot');
+ let view='funeral',look='classic';
+ const alt={funeral:{classic:'LINDA funeral management dashboard in the classic look, showing coming-up funerals, active cases and recent cases',glass:'LINDA funeral management dashboard in the Glass look, showing collections, the next funeral route, coming up and needs attention'},business:{classic:'LINDA business dashboard in the classic look',glass:'LINDA business dashboard in the Glass look, showing open tasks, appointments, your day and coming up'}};
+ function render(){tabs.forEach(t=>{const on=t.dataset.view===view;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById('points-'+t.dataset.view).hidden=!on});looks.forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===look));img.src='assets/linda/shot-'+view+'-'+look+'.webp';img.alt=alt[view][look]}
+ tabs.forEach((t,i)=>{t.addEventListener('click',()=>{view=t.dataset.view;render()});t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];view=n.dataset.view;render();n.focus()}})});
+ looks.forEach(b=>b.addEventListener('click',()=>{look=b.dataset.look;render()}));
+ [['xs','shot-funeral-glass'],['xs','shot-business-classic'],['xs','shot-business-glass']].forEach(([_,n])=>{const i=new Image();i.src='assets/linda/'+n+'.webp'});
+ const mv=document.getElementById('mainvideo'),vb=[...document.querySelectorAll('.vtabs button[data-src]')];
  vb.forEach(b=>b.addEventListener('click',()=>{vb.forEach(x=>x.setAttribute('aria-pressed',x===b));const k=b.dataset.src;mv.poster='assets/linda/poster-'+k+'.jpg';mv.querySelector('source').src='assets/linda/linda-'+k+'.mp4';mv.load()}));
+ const pv=document.getElementById('phonevideo'),pb=[...document.querySelectorAll('.vtabs button[data-v]')];
+ pb.forEach(b=>b.addEventListener('click',()=>{pb.forEach(x=>x.setAttribute('aria-pressed',x===b));const k=b.dataset.v,f={ad:['poster-ad','linda-ad-vertical'],funeral:['poster-funeral-vertical','linda-funeral-vertical'],business:['poster-business-vertical','linda-business-vertical']}[k];pv.poster='assets/linda/'+f[0]+'.jpg';pv.querySelector('source').src='assets/linda/'+f[1]+'.mp4';pv.load()}));
  document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()})));
 })();
 
